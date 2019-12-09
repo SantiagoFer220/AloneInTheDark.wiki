@@ -4,6 +4,9 @@ Next We will manually drag the sprite and text of items into the inventory in th
 To do this, we simply declare a series of public arrays with the size of the number of slots available. Then in code we manipulate whether something is visible by setting xxx.enabled=true/false.
 
 To use the item, the logic is simple is straightforward: after picking up the item, the bool beingPickedUp is set to true and the item will be passed to the inventory as a GameObject which will pass all its sprites and functions and will be enabled to visible to the player. To use the item, the bool beingUsed will be set to true, triggering related functions.
+For example, when we use the key item, a boolean will be set to true and passed to the door trigger function, as if saying "it's ok to open the door now", and then if the player is inside the door trigger and presss F, the door would open. It's all really simple logic and mostly about passing booleans to different scripts, which is done by dragging GameObject in inspector and use getComponent to get the scripts.
+
+
 
  
  
